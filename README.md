@@ -241,10 +241,94 @@ I prioritised data preservation, examined the Windows Recovery Environment and s
 
 **Skills demonstrated:** Windows troubleshooting, disaster recovery, data preservation, binary comparison, digital signature verification, security event analysis, risk assessment and technical documentation.
 
+📄 [Consultar informe técnico completo (PDF)](./RSP_Informe%20de%20incidencia%20tecnica.pdf)
+
 ---
 
-<div align="center">
-  <strong>Roy Sánchez Prato</strong><br>
-  IT Support &amp; Cybersecurity<br><br>
-  <em>Diagnosticar con evidencia. Recuperar con criterio. Prevenir con responsabilidad.</em>
-</div>
+<table lang="es" role="presentation" cellpadding="0" cellspacing="0" border="0"
+       style="border-collapse:collapse; font-family:Arial,Helvetica,sans-serif; color:#243447;">
+  <tr>
+    <!-- Logo enlazado al portfolio -->
+    <td valign="top" style="padding:2px 14px 0 0;">
+      <a href="https://roysanchezprato.netlify.app/" style="text-decoration:none;">
+        <img src="https://roysanchezprato.netlify.app/assets/Logo/Logo_sin_fondo.png"
+             alt="RSP Logo" width="76"
+             style="display:block; width:76px; height:auto; border:0;">
+      </a>
+    </td>
+
+    <!-- Identidad y contacto -->
+    <td valign="top" style="border-left:2px solid #168577; padding:0 0 0 14px;">
+      <table role="presentation" cellpadding="0" cellspacing="0" border="0"
+             style="border-collapse:collapse;">
+        <tr>
+          <td style="font-size:19px; line-height:24px; color:#143555;">
+            <strong>Roy Sánchez Prato</strong>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:2px 0 8px; font-size:13px; line-height:18px; color:#245a65;">
+            <strong>Técnico Informático (ASIR) | Junior Cybersecurity Analyst</strong>
+          </td>
+        </tr>
+        <tr>
+          <td style="font-size:13px; line-height:20px;">
+            <img src="https://fonts.gstatic.com/s/e/notoemoji/17.0/1f4cd/32.png"
+                 alt="" width="14" height="14" style="vertical-align:middle; border:0;">
+            &nbsp;Madrid, España
+          </td>
+        </tr>
+        <tr>
+          <td style="font-size:13px; line-height:20px;">
+            <img src="https://fonts.gstatic.com/s/e/notoemoji/17.0/1f310/32.png"
+                 alt="" width="14" height="14" style="vertical-align:middle; border:0;">
+            &nbsp;<a href="https://roysanchezprato.netlify.app/"
+                     style="color:#145a78; text-decoration:underline;"><strong>roysanchezprato.netlify.app</strong></a>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding-top:8px;">
+            <!-- Redes sociales -->
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+              <tr>
+                <td style="padding-right:16px; font-size:12px;">
+                  <a href="https://github.com/Roysanchezprato"
+                     style="color:#143555; text-decoration:none;">
+                    <img src="https://roysanchezprato.netlify.app/assets/Logo/github.png"
+                         alt="" width="18" height="18" style="vertical-align:middle; border:0;">
+                    &nbsp;GitHub
+                  </a>
+                </td>
+                <td style="font-size:12px;">
+                  <a href="https://www.linkedin.com/in/roysp/"
+                     style="color:#143555; text-decoration:none;">
+                    <img src="https://roysanchezprato.netlify.app/assets/Logo/linkedin.png"
+                         alt="" width="18" height="18" style="vertical-align:middle; border:0;">
+                    &nbsp;LinkedIn
+                  </a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- Pie de firma -->
+  <tr>
+    <td colspan="2" style="padding-top:14px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"
+             style="border-collapse:collapse; max-width:500px;">
+        <tr>
+          <td style="border-top:1px solid #cddcde; padding-top:8px;
+                     font-size:11px; line-height:16px; color:#52616c;">
+            <strong>© 2026 Roy Sánchez Prato.</strong> Todos los derechos reservados.<br>
+            <em>Aviso Legal: Este mensaje y cualquier archivo adjunto son confidenciales
+            y van dirigidos exclusivamente a su destinatario.</em>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
